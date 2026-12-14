@@ -1,0 +1,12 @@
+*.exe
+*.test
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+build/
+coverage.out
+*.tfstate
+*.tfstate.*
+.terraform/
